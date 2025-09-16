@@ -1,0 +1,40 @@
+Ea1,Site Survey,5,
+Ea2,Site cleaning and excavation,7,Ea1
+Ea3,Temporary facilities,5,Ea1
+FD1,Pile work,14,Ea2
+FD2,Concrete work,10,FD1
+FD3,Reinforcement work,7,FD1
+FD4,Form work,7,FD1
+FD5,Backfilling and protection,5, FD2;FD3;FD4
+ST11,Floor work floor 1,10,FD5
+ST12,Column floor 1,7,ST11
+ST13,Beam floor 1,7,ST12
+AR11,Floor finishing Floor 1,10,ST13
+AR12,Wall work Floor 1,14,ST13
+AR13,Ceiling work Floor 1,7,AR12
+AR14,Door Windows and Mesh Screen Floor 1,7,AR12
+AR15,Painting Floor 1,7,AR13;AR14
+AR16,Stair work,7,ST13
+Sa11,Piping Installation Floor 1,7,AR12
+Sa12,Tank Installation,5,Sa11
+Sa13,Gutter and Drainage System Floor 1,5,Sa11
+EL11,Electric Wire Installation Floor 1,10,AR12
+EL12,Switch and Outlet Installation Floor 1,7,EL11
+ST21,Floor work floor 2,10,ST13
+ST22,Column work floor 2,7,ST21
+ST23,Beam work floor 2,7,ST22
+AR21,Floor finishing floor 2,10,ST23
+AR22,Wall work Floor 2,14,ST23
+AR23,Ceiling work Floor 2,7,AR22
+AR24,Door Windows and Mesh Screen Floor 2,7,AR22
+AR25,Painting Floor 2,7,AR23;AR23
+Sa21,Piping Installation Floor 2,10,AR22
+Sa23,Gutter and Drainage Floor 2,5,Sa21
+EL21,Electric Wire Installation Floor 2,10,AR22
+EL22,Switch and outlet Installation Floor 2,7,EL21
+Rf1,Roof Frame Installation,7,ST23
+Rf2,Roof Covering,7,Rf1
+Rf3,Roof Gutter and Downpipes,5,Rf2
+MEP1,HVAC,7, AR13;AR23
+MEP2,HVAC,7, AR13;AR23
+MEP3,Sanitary and Drainage Connection,5, Sa12;Sa13;Sa23
